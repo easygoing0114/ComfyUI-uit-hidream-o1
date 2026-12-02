@@ -1,3 +1,5 @@
+
+
 <div align="center">
 <img width="705" height="500" alt="ComfyUI-uit-hidream-o1_banner_silver_ratio" src="images/ComfyUI-uit-hidream-o1_banner_21_9_new_photoreal.png">
 </div>
@@ -17,8 +19,9 @@ Single sampling node (**UIT Sampler**) for [HiDream-O1-Image](https://github.com
 
 ## Models
 
-- [Comfy-Org (Recommended)](https://huggingface.co/Comfy-Org/HiDream-O1-Image/tree/main/checkpoints)
-- [HiDream-O1-Image_clear (Finetuned model for clear outputs)](https://huggingface.co/easygoing0114/HiDream-O1-Image_clear)
+- [HiDream-O1-Image_clear_v2 (Recomended Finetuned model for clear outputs)](https://huggingface.co/easygoing0114/HiDream-O1-Image_clear_v2)
+- [HiDream-O1-Image_clear_v1 (Finetuned model for clear outputs)](https://huggingface.co/easygoing0114/HiDream-O1-Image_clear_v1)
+- [Comfy-Org](https://huggingface.co/Comfy-Org/HiDream-O1-Image/tree/main/checkpoints)
 - [HiDream-O1-Image (Official)](https://huggingface.co/HiDream-ai/HiDream-O1-Image)
 - [HiDream-O1-Image-Dev (Official)](https://huggingface.co/HiDream-ai/HiDream-O1-Image-Dev)
 - [HiDream-O1-Image-Dev-2604 (Official)](https://huggingface.co/HiDream-ai/HiDream-O1-Image-Dev-2604)

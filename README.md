@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/7fdd117d-f95f-4cdd-ab93-aa55e654f268
 - [HiDream-O1-Image-Dev (Official)](https://huggingface.co/HiDream-ai/HiDream-O1-Image-Dev)
 - [HiDream-O1-Image-Dev-2604 (Official)](https://huggingface.co/HiDream-ai/HiDream-O1-Image-Dev-2604)
 
-## Workflows
+## ComfyUI Workflow
 
 ### Text to Image
 

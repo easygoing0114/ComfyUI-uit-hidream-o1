@@ -39,34 +39,8 @@ https://github.com/user-attachments/assets/7fdd117d-f95f-4cdd-ab93-aa55e654f268
 
 ## ComfyUI Workflow
 
-### Text to Image
-
 <div align="center">
-<img width="400" height="400" alt="cat_sleeping_photo" src="images/cat_sleeping_photo.png">
-</div>
-
-<div align="center">
-<img alt="hidream-o1-t2i_workflow_20260520" src="images/uit-hidream-o1-t2i_20260520.png" width="800">
-</div>
-
-### Image to Image
-
-<div align="center">
-<img width="400" height="400" alt="cat_sleeping_photo" src="images/cat_sleeping_anime.png">
-</div>
-
-<div align="center">
-<img alt="hidream-o1-i2i_workflow_20260520" src="images/uit-hidream-o1-i2i_20260520.png" width="800">
-</div>
-
-### Image Edit
-
-<div align="center">
-<img width="400" height="400" alt="cat_sleeping_fireplace" src="images/cat_sleeping_fireplace.png" width="800">
-</div>
-
-<div align="center">
-<img alt="hidream-o1-edit_workflow_20260520" src="images/uit-hidream-o1-edit_20260520.png" width="800">
+<img alt="hidream-o1-t2i_workflow_20260520" src="images/uit-hidream-o1-t2i_20260520.png" width="800" height="303">
 </div>
 
 These images contain ComfyUI workflow.

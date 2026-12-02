@@ -19,7 +19,7 @@ Single sampling node (**UIT Sampler**) for [HiDream-O1-Image](https://github.com
 
 ## Models
 
-- [HiDream-O1-Image_clear_v2 (Recomended Finetuned model for clear outputs)](https://huggingface.co/easygoing0114/HiDream-O1-Image_clear_v2)
+- [HiDream-O1-Image_clear_v2 (Finetuned model for clear outputs)](https://huggingface.co/easygoing0114/HiDream-O1-Image_clear_v2) (Recomended)
 - [HiDream-O1-Image_clear_v1 (Finetuned model for clear outputs)](https://huggingface.co/easygoing0114/HiDream-O1-Image_clear_v1)
 - [Comfy-Org](https://huggingface.co/Comfy-Org/HiDream-O1-Image/tree/main/checkpoints)
 - [HiDream-O1-Image (Official)](https://huggingface.co/HiDream-ai/HiDream-O1-Image)

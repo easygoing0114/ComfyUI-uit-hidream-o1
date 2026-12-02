@@ -40,10 +40,12 @@ https://github.com/user-attachments/assets/7fdd117d-f95f-4cdd-ab93-aa55e654f268
 ## ComfyUI Workflow
 
 <div align="center">
-<img alt="hidream-o1-t2i_workflow_20260520" src="images/uit-hidream-o1-t2i_20260520.png" width="800" height="303">
+<img alt="hidream-o1-t2i_workflow_20260520" src="images/HiDream-O1-Image_clear_v2_image_edit_20261120.png" width="800" height="303">
 </div>
 
-These images contain ComfyUI workflow.
+<div align="center">
+This image contain ComfyUI workflow.
+</div>
 
 ### UIT Sampler
 

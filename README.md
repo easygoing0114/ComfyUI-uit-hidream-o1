@@ -98,7 +98,7 @@ This image contain ComfyUI workflow.
 ### Install via Nodes Manager
 
 <div align="center">
-<img alt="uit-hidream-o1-search-node-manager" src="images/uit-hidream-o1-search-node-manager_with_box.png" width="800" height="500">
+<img alt="uit-hidream-o1-search-node-manager" src="images/nodes-manager-uit-hidream-o1_search_screenshot_with_arrow.png" width="600" height="375">
 </div>
 
 ### Manual Install

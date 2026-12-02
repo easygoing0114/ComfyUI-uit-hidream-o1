@@ -1,5 +1,4 @@
 
-
 <div align="center">
 <img width="705" height="500" alt="ComfyUI-uit-hidream-o1_banner_silver_ratio" src="images/ComfyUI-uit-hidream-o1_banner_21_9_new_photoreal.png">
 </div>
@@ -7,6 +6,18 @@
 # ComfyUI-uit-hidream-o1
 
 Single sampling node (**UIT Sampler**) for [HiDream-O1-Image](https://github.com/HiDream-ai/HiDream-O1-Image) .
+
+<div align="center">
+
+https://github.com/user-attachments/assets/7fdd117d-f95f-4cdd-ab93-aa55e654f268
+
+</div>
+
+<div align="center">
+  
+[Watch the high-resolution version on YouTube](https://www.youtube.com/watch?v=SXOupdTmkpo)
+
+</div>
 
 ## Features
 
